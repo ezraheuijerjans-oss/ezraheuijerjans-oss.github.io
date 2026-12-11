@@ -52,4 +52,6 @@ dialog::backdrop { background: rgba(0,0,0,.85); }
 /* Gelijke ruimte tussen logo, menu, icoontjes en paginatitel */
 .sub nav { margin-top: 24px; }
 .sub .social { margin-top: 14px; }
-main > h1:first-child { margin-top: -15px; }
+main > h1:first-child { margin-top: -5px; }
+.sub header { padding-top: 9px; }
+.sub .logo { width: min(265px, 65vw); }
