@@ -43,3 +43,4 @@ dialog::backdrop { background: rgba(0,0,0,.85); }
 .columns .text > div { padding-bottom: 0; }
 /* Portfolio-tegels smaller, met de achtergrond als rand eromheen (zoals Adobe Portfolio) */
 @media (min-width: 701px) { .cover { width: min(1400px, 84%); margin: 0 auto; } }
+@media (min-width: 701px) { main.rand { width: min(1400px, 84%); margin: 0 auto; } }
